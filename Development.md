@@ -25,7 +25,7 @@ pip install -r requirements.txt
 ## Installing The Program In The Virtual Environment (For Testing)
 To build the program inside the virtual environment, just execute the following command:
 ```
-python3 setup.py install
+python3 setup.py develop
 ```
 
 It installs all files inside the virtual environment. After this step, you are able to use the command `dapsenv`. Everytime when you change something in the code, you need to install the program again.
