@@ -9,12 +9,12 @@ python3 python3-virtualenv python3-pip git
 
 Just clone the repository now (if it's not done yet) and change to the directory. Now you need to create a virtual environment. This can be done with:
 ```
-pyvenv daps-buildenv
+pyvenv dapsenv
 ```
 
 Now you need to source the virtual environment activation file:
 ```
-source daps-buildenv/bin/activate
+source dapsenv/bin/activate
 ```
 
 Install all required development tools:
