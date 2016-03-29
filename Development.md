@@ -1,0 +1,8 @@
+# Development
+On this page you can find information how to set up your development environment and some other useful stuff.
+
+## Setting Up The Development Environment
+Install the following packages (package names were picked from the repository list of openSUSE Leap 42.1)
+```
+python3 python3-virtualenv
+```
