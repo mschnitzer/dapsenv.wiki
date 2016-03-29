@@ -11,3 +11,8 @@ Just clone the repository now (if it's not done yet) and change to the directory
 ```
 pyvenv daps-buildenv
 ```
+
+Now you need to source the virtual environment activation file:
+```
+source daps-buildenv/bin/activate
+```
