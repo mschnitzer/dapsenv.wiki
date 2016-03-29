@@ -16,8 +16,3 @@ Now you need to source the virtual environment activation file:
 ```
 source dapsenv/bin/activate
 ```
-
-Install all required development tools:
-```
-pip install -r requirements
-```
