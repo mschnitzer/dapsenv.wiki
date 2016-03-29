@@ -17,6 +17,11 @@ Now you need to source the virtual environment activation file:
 source dapsenv/bin/activate
 ```
 
+Install needed dependencies via pip:
+```
+pip install -r requirements.txt
+```
+
 ## Installing The Program In The Virtual Environment (For Testing)
 To build the program inside the virtual environment, just execute the following command:
 ```
