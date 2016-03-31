@@ -22,7 +22,7 @@ Install needed dependencies via pip:
 pip install -r requirements.txt
 ```
 
-It's important to be in the virtual environment to develop.
+It's important to be in the virtual environment for development.
 
 ## Installing The Program In The Virtual Environment (For Testing)
 To build the program inside the virtual environment, just execute the following command:
