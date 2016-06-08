@@ -3,7 +3,7 @@ It's possible to let the Daemon start an API server what will listen on the give
 ## Protocol
 The API server is using the WebSocket protocol to transfer data over network.
 
-## Configuration
+## Configuration (Server)
 Open the configuration file, what gets read on each `dapsenv` call. You'll find these entries (by default):
 ```
 # Specifies if a API server should be automatically started when the daemon starts
@@ -21,6 +21,18 @@ To enable the API server on each `dapsenv daemon` call, you have to set the valu
 The `api_server_port` can be changed to a valid port.
 
 **NOTE: If you'd like to connect to the API server from a different computer, you maybe need to allow incoming TCP connections to that port.**
+
+## Configuration (Client)
+Inside the configuration file, you find the following entries:
+```
+# Sets the default IP address for client. Will be used for actions like `status` or `trigger-build`
+api_client_default_ip=127.0.0.1
+
+# Sets the default port for client. Will be used for actions like `status` or `trigger-build`
+api_client_default_port=5555
+```
+
+As already described in the configuration file, these settings set default values for some commands. All client client commands have `--ip` and `--port` option to override the settings from the configuration file.
 
 ## Implemented Client Functions
 To communicate with an API server, `dapsenv` has some commands implemented.
