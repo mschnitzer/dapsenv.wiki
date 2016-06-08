@@ -20,9 +20,10 @@ source dapsenv/bin/activate
 Install needed dependencies via pip:
 ```
 pip install -r requirements.txt
+pip install -r devel_requirements.txt
 ```
 
-It's important to be in the virtual environment for development.
+It's important to be in the virtual environment for development. Otherwise you cannot use the `dapsenv` command.
 
 ## Installing The Program In The Virtual Environment (For Testing)
 To build the program inside the virtual environment, just execute the following command:
@@ -30,4 +31,4 @@ To build the program inside the virtual environment, just execute the following 
 python3 setup.py develop
 ```
 
-It installs all files inside the virtual environment. After this step, you are able to use the command `dapsenv`. Everytime when you change something in the code, you need to install the program again.
+It installs all files inside the virtual environment. After this step, you are able to use the command `dapsenv`. Whenever you change something in the code, you need to install the program again.
