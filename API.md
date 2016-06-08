@@ -1,5 +1,8 @@
 It's possible to let the Daemon start an API server what will listen on the given IP and Port. In the configuration file are several properties to configure the API server.
 
+## Protocol
+The API server is using the WebSocket protocol to transfer data over network.
+
 ## Configuration
 Open the configuration file, what gets read on each `dapsenv` call. You'll find these entries (by default):
 ```
@@ -13,8 +16,25 @@ api_server=false
 api_server_port=5555
 ```
 
-To enable the API server on each `dapsenv daemon` call, you have to set the value `false` of `api_server` to `true`. When this is done, `dapsenv daemon` will start in a separate thread an API server, what will listen on the port what is specified in `api_server_port`.
+To enable the API server on each `dapsenv daemon` call, you have to set the value `false` of `api_server` to `true`. When this is done, `dapsenv daemon` will start an API server, what will listen on the port what is specified in `api_server_port`.
 
 The `api_server_port` can be changed to a valid port.
 
 **NOTE: If you'd like to connect to the API server from a different computer, you maybe need to allow incoming TCP connections to that port.**
+
+## Implemented Client Functions
+To communicate with an API server, `dapsenv` has some commands implemented.
+
+**Note: It's not required to provide the `--ip` or `--port` option. These options are optional, since these options have a default value and can be set inside the configuration file.**
+
+**1.** Retrieve Status
+The `status` command returns some useful information about what the Daemon is actually doing.
+```
+dapsenv stauts --ip [API_SERVER_IP] --port [API_SERVER_PORT]
+```
+
+**2.** Trigger Build Requests
+Build requests can be triggerd by using `trigger-build` command. The command requires to get at least one DC-File what should be built in the `dapsenv` daemon environment.
+```
+dapsenv trigger-build --ip [API_SERVER_IP] --port [API_SERVER_PORT] DC_FILES [DC_FILES...]
+```
