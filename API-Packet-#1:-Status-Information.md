@@ -10,7 +10,7 @@ The **Status Packet** returns detailed information about what the daemon is curr
 {
    "id":1,
    "running_builds":4,
-   "scheduled_builds":0
+   "scheduled_builds":0,
    "jobs":[
       {
          "project":"Cloud6",
