@@ -47,3 +47,7 @@ The **Status Packet** returns detailed information about what the daemon is curr
    ],
 }
 ```
+
+Explanation:
+* status: 1 = Build is currently running, 0 = Build request is scheduled
+* time_started: Since when is the build running (Unix Timestamp)
