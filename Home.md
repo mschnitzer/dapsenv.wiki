@@ -1,1 +1,1 @@
-Welcome to the daps-buildenv wiki!
+This Wiki is targeting developers and contributors! Refer to the man page, if you're just a normal user.
