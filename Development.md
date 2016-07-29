@@ -3,7 +3,7 @@ On this page you can find information how to set up your development environment
 
 ## Enabling Docker Use
 
-To be able to use Docker, install the package `docker`. Additionally, make sure your user is a member of the Docker group.
+To be able to use Docker, install the package `docker`. Additionally, make sure your user is a member of the `docker` group.
 
 ## Setting Up The Development Environment
 
